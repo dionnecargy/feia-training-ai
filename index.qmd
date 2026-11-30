@@ -1,0 +1,16 @@
+---
+title: "Prompt Engineering"
+---
+
+Evaluate the following two prompts. Can you: 
+
+- Label the **Task**, **Context**, and **Reference**?
+- Identify what is **missing**?
+
+## Prompt 1:
+
+> "Develop a step-by-step guide outlining the key activities involved in investigating a cholera outbreak. Present the information using the attached outbreak investigation checklist."
+
+## Prompt 2:
+
+> "Explain the key measles surveillance indicators, including their definitions, methods of calculation and interpretation. Organise the information into a table following the layout of the attached surveillance indicator guide."
