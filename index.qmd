@@ -2,6 +2,8 @@
 title: "Prompt Engineering"
 ---
 
+![](sparkle_logo.png)
+
 Evaluate the following two prompts. Can you: 
 
 - Label the **Task**, **Context**, and **Reference**?
