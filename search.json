@@ -1,0 +1,72 @@
+[
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "What makes a good prompt?",
+    "section": "",
+    "text": "The objective of this activity is to assess the prompt based on the TCREI Framework:\nThe “TCR” contain three key features for prompt engineering:\nA reference does not always have to be an attachment. It can also be an explicit instruction, such as “Present the findings in a table with columns for indicator, definition, calculation and interpretation.” This is particularly useful when participants do not have an existing template to upload."
+  },
+  {
+    "objectID": "about.html#outbreak-investigation-cholera",
+    "href": "about.html#outbreak-investigation-cholera",
+    "title": "What makes a good prompt?",
+    "section": "1. Outbreak investigation: Cholera",
+    "text": "1. Outbreak investigation: Cholera\nInitial prompt: “Develop a step-by-step guide outlining the key activities involved in investigating a cholera outbreak. Present the information using the attached outbreak investigation checklist.”\n\nContext is absent\nReason for task is unclear\nNo persona (which is ok)\nCan you name anything else?\n\nBetter prompt: “Our country has recently reported an increase in suspected cholera cases in several districts. I am a junior epidemiologist assigned to support the outbreak investigation. As a senior epidemiologist, please develop a step-by-step guide outlining the key activities involved in investigating a cholera outbreak, from initial notification through to the implementation of control measures. Please present the information using the attached outbreak investigation checklist.”\n\nTask: Develop a step-by-step guide outlining the key activities involved in investigating a cholera outbreak.\nContext: Our country has recently reported an increase in suspected cholera cases in several districts. I am a junior epidemiologist assigned to support the outbreak investigation.\nReference: Present the information using the attached outbreak investigation checklist."
+  },
+  {
+    "objectID": "about.html#descriptive-epidemiology-dengue-fever",
+    "href": "about.html#descriptive-epidemiology-dengue-fever",
+    "title": "What makes a good prompt?",
+    "section": "2. Descriptive epidemiology: Dengue fever",
+    "text": "2. Descriptive epidemiology: Dengue fever\nInitial prompt: “Analyse dengue fever surveillance data and describe epidemiological trends. Present the findings in the format of the attached epidemiological surveillance report.”\n\nContext is missing\nReason for task is missing\nNo persona\nCan you name anything else?\n\nBetter prompt: “I am working in the national surveillance unit and have received dengue fever surveillance data covering the last 12 months. My supervisor has asked me to describe the epidemiological trends to identify potential seasonal patterns and high-risk populations. As an experienced epidemiologist, please guide me through the steps I should follow to analyse this data by person, place and time. What are the key analytical approaches I should use, and how should I structure my findings? Present your guidance in the format of the attached epidemiological surveillance report template.”\n\nTask: Analyse the data by person, place and time, highlighting important epidemiological trends and patterns.\nContext: I am working in the national surveillance unit and have received dengue fever surveillance data covering the last 12 months. My supervisor wants to identify seasonal patterns and high-risk populations.\nReference: Present the findings in the format of the attached epidemiological surveillance report."
+  },
+  {
+    "objectID": "about.html#surveillance-performance-report-tuberculosis",
+    "href": "about.html#surveillance-performance-report-tuberculosis",
+    "title": "What makes a good prompt?",
+    "section": "3. Surveillance performance report: Tuberculosis",
+    "text": "3. Surveillance performance report: Tuberculosis\nInitial prompt: “I am an epidemiologist working in the national tuberculosis programme. At the end of each quarter, I am required to prepare a report summarising the country’s TB surveillance performance. My manager wants a clear overview of case notification trends, treatment outcomes, geographical distribution and potential gaps in programme performance. Please guide me through the key analytical steps and indicators I should examine in my quarterly dataset.”\n\nNo reference\nCan you name anything else?\n\nBetter prompt: “I am an epidemiologist working in the national tuberculosis programme. At the end of each quarter, I am required to prepare a report summarising the country’s TB surveillance performance. My manager wants a clear overview of case notification trends, treatment outcomes, geographical distribution and potential gaps in programme performance. Please prepare an epidemiological summary of the provided data and highlight the main findings and recommendations. Use the structure and presentation style of the attached quarterly TB report.”\n\nTask: Prepare an epidemiological summary of the provided data and highlight the main findings and recommendations.\nContext: I am an epidemiologist working in the national tuberculosis programme and must prepare quarterly surveillance reports covering case notifications, treatment outcomes, geographical distribution and programme performance.\nReference: Use the structure and presentation style of the attached quarterly TB report."
+  },
+  {
+    "objectID": "about.html#disease-surveillance-measles",
+    "href": "about.html#disease-surveillance-measles",
+    "title": "What makes a good prompt?",
+    "section": "4. Disease surveillance: Measles",
+    "text": "4. Disease surveillance: Measles\nInitial prompt: “Explain the key measles surveillance indicators, including their definitions, methods of calculation and interpretation. Organise the information into a table following the layout of the attached surveillance indicator guide.”\n\nAlthough context is missing, it’s ok here, but context would always be good\nNo persona or format of task\nCan you name anything else?\n\nBetter prompt: “Our country has experienced a decline in routine childhood immunisation coverage, and there are concerns about the potential for measles outbreaks. I am a surveillance officer responsible for monitoring vaccine-preventable diseases. As an experienced epidemiologist, please explain the key measles surveillance indicators, including their definitions, methods of calculation and interpretation. Organise the information into a table following the layout of the attached surveillance indicator guide.”\n\nTask: Explain the key measles surveillance indicators, including their definitions, methods of calculation and interpretation.\nContext: Our country has experienced declining routine childhood immunisation coverage. I am a surveillance officer responsible for monitoring vaccine-preventable diseases.\nReference: Organise the information into a table following the layout of the attached surveillance indicator guide."
+  },
+  {
+    "objectID": "about.html#epidemiological-analysis-malaria",
+    "href": "about.html#epidemiological-analysis-malaria",
+    "title": "What makes a good prompt?",
+    "section": "5. Epidemiological analysis: Malaria",
+    "text": "5. Epidemiological analysis: Malaria\nInitial prompt: “Analyse malaria data to identify trends and geographical hotspots. Present the results using graphs, tables and narrative structure in the attached district health report template.”\n\nAsking the AI to analyse data (bad)\nNo context or task persona\nVague reference\nCan you name anything else?\n\nBetter prompt: “I work as a district epidemiologist in a malaria-endemic region where malaria cases have increased over the past three months. The district health manager wants to understand the magnitude and distribution of the increase to inform resource allocation. Please outline the analytical steps I should follow to identify trends, geographical hotspots and population groups most affected in my dataset. What visualisations and summary statistics would be most useful? Present your guidance using the structure of the attached district health report template.”\n\nTask: Analyse the provided malaria data to identify trends, geographical hotspots and population groups most affected.\nContext: I work as a district epidemiologist in a malaria-endemic region where malaria cases have increased over the past three months. The district health manager needs evidence to inform resource allocation.\nReference: Present the results using the graphs, tables and narrative structure in the attached district health report template."
+  },
+  {
+    "objectID": "about.html#outbreak-preparedness-acute-watery-diarrhoea",
+    "href": "about.html#outbreak-preparedness-acute-watery-diarrhoea",
+    "title": "What makes a good prompt?",
+    "section": "6. Outbreak preparedness – Acute watery diarrhoea",
+    "text": "6. Outbreak preparedness – Acute watery diarrhoea\nInitial prompt: “Identify the key epidemiological risk factors, early warning signals, surveillance activities and preparedness measures.”\n\nNo context or reference\nNo persona or format for the task\nCan you name anything else?\n\nBetter prompt: “Our province has experienced several outbreaks of acute watery diarrhoea during the rainy season over the past five years. I am a provincial epidemiologist tasked with strengthening outbreak preparedness before the next rainy season. Please identify the key epidemiological risk factors, early warning signals, surveillance activities and preparedness measures that should be prioritised. Organise the recommendations into a preparedness action plan using the attached template.”\n\nTask: Identify key epidemiological risk factors, early warning signals, surveillance activities and preparedness measures that should be prioritised.\nContext: Our province has experienced several outbreaks of acute watery diarrhoea during the rainy season over the past five years. I am a provincial epidemiologist tasked with strengthening preparedness.\nReference: Organise the recommendations into a preparedness action plan using the attached template."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Prompt Engineering",
+    "section": "",
+    "text": "Evaluate the following two prompts. Can you:"
+  },
+  {
+    "objectID": "index.html#prompt-1",
+    "href": "index.html#prompt-1",
+    "title": "Prompt Engineering",
+    "section": "Prompt 1:",
+    "text": "Prompt 1:\n\n“Develop a step-by-step guide outlining the key activities involved in investigating a cholera outbreak. Present the information using the attached outbreak investigation checklist.”"
+  },
+  {
+    "objectID": "index.html#prompt-2",
+    "href": "index.html#prompt-2",
+    "title": "Prompt Engineering",
+    "section": "Prompt 2:",
+    "text": "Prompt 2:\n\n“Explain the key measles surveillance indicators, including their definitions, methods of calculation and interpretation. Organise the information into a table following the layout of the attached surveillance indicator guide.”"
+  }
+]
